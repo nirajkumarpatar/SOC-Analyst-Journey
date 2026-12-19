@@ -50,6 +50,47 @@ No.| Room Name| Status| TryHackMe Link
 10| Defensive Security Intro| Completed| "View Room" (https://tryhackme.com/room/defensivesecurityintroexp)
 11| Careers in Cyber| Completed| "View Room" (https://tryhackme.com/room/careersincybersn)
 12| Network Traffic Basics| Completed| "View Room" (https://tryhackme.com/room/networktrafficbasics)
+Network Security
+13. Network Traffic Basics
+Learned: Fundamentals of network traffic and communication.
+TryHackMe Room
+14. Network Security Essentials
+Learned: Essential network security concepts.
+TryHackMe Room
+15. Network Discovery Detection
+Learned: Network discovery techniques and detection.
+TryHackMe Room
+Web Security
+16. Web Security Essentials
+Learned: Web security fundamentals.
+TryHackMe Room
+17. Detecting Web Attacks
+Learned: Detection of web-based attacks.
+TryHackMe Room
+Windows Security
+18. Windows Logging for SOC
+Learned: Windows security logs and event monitoring.
+TryHackMe Room
+19. Windows Threat Detection 1
+Learned: Windows threat detection fundamentals.
+TryHackMe Room
+Linux Security
+20. Linux Logging for SOC
+Learned: Linux logs and security event monitoring.
+TryHackMe Room
+21. Linux Threat Detection 1
+Learned: Linux threat detection fundamentals.
+TryHackMe Room
+Malware Analysis & Threat Intelligence
+22. Malware Classification
+Learned: Malware types and classification.
+TryHackMe Room
+23. Intro to Cyber Threat Intel
+Learned: Fundamentals of Cyber Threat Intelligence (CTI).
+TryHackMe Room
+24. File and Hash Threat Intel
+Learned: File-based threat intelligence and hash analysis.
+TryHackMe Room
 
 ---
 
